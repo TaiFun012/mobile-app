@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment note</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone dimmed checkout-page">
+    <div class="underlay">
+      <header class="topbar">
+        <a class="icon-button small-icon" href="../screen_12/index.html" aria-label="Back">&#8249;</a>
+        <div class="topbar-title">Checkout</div>
+        <span></span>
+      </header>
+      <h1 class="page-title">Payment</h1>
+      <h2 class="section-head">Payment method</h2>
+      <div class="option-card">
+        <label class="option-row">
+          <span class="radio-dot active"></span>
+          <span class="pay-icon card">▣</span>
+          <span>Card</span>
+        </label>
+      </div>
+      <h2 class="section-head">Delivery method.</h2>
+      <div class="option-card">
+        <label class="option-row">
+          <span class="radio-dot active"></span>
+          <span>Door delivery</span>
+        </label>
+        <label class="option-row">
+          <span class="radio-dot"></span>
+          <span>Pick up</span>
+        </label>
+      </div>
+      <div class="total-row">
+        <span>Total</span>
+        <strong>23,000</strong>
+      </div>
+      <button class="btn" type="button">Proceed to payment</button>
+    </div>
+
+    <form class="modal-card note-edit-modal" action="../screen_3/index.html" method="get" aria-labelledby="note-title">
+      <h2 id="note-title">Please note</h2>
+      <div class="modal-body">
+        <label class="fee-line editable-fee" for="mainland-fee">
+          <span class="fee-label">DELIVERY TO MAINLAND</span>
+          <input id="mainland-fee" name="mainland-fee" value="N1000 - N2000" aria-label="Delivery to mainland fee">
+        </label>
+        <label class="fee-line editable-fee" for="island-fee">
+          <span class="fee-label">DELIVERY TO ISLAND</span>
+          <input id="island-fee" name="island-fee" value="N2000 - N3000" aria-label="Delivery to island fee">
+        </label>
+      </div>
+      <div class="modal-actions">
+        <a class="btn ghost compact" href="../screen_11/index.html">Cancel</a>
+        <button class="btn compact" type="submit">Proceed</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone auth-phone">
+    <input class="auth-toggle" type="radio" name="authTab" id="auth-login" checked>
+    <input class="auth-toggle" type="radio" name="authTab" id="auth-signup">
+    <section class="auth-card" aria-label="Login and sign-up">
+      <div class="auth-logo"><img src="../assets/login avatar.png" alt="Food app logo"></div>
+      <nav class="auth-tabs" aria-label="Authentication tabs">
+        <label for="auth-login">Login</label>
+        <label for="auth-signup">Sign-up</label>
+      </nav>
+    </section>
+    <form class="auth-form auth-login-form" action="../screen_3/index.html">
+      <div class="field">
+        <label for="email">Email address</label>
+        <input id="email" name="email" value="Dosamarvis@gmail.com">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" value="password">
+      </div>
+      <a class="forgot-link" href="#forgot">Forgot passcode?</a>
+      <button class="btn" type="submit">Login</button>
+    </form>
+    <form class="auth-form auth-signup-form" action="../screen_3/index.html">
+      <div class="field">
+        <label for="signup-email">Email address</label>
+        <input id="signup-email" name="email" value="Dosamarvis@gmail.com">
+      </div>
+      <div class="field">
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password" value="password">
+      </div>
+      <a class="forgot-link" href="#forgot">Forgot passcode?</a>
+      <button class="btn" type="submit">Sign-up</button>
+    </form>
+  </main>
+</body>
+</html>
+
